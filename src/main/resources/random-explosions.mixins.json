@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "dev.randomexplosions.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "CreeperAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

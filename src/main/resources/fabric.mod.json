@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "random-explosions",
+  "version": "${version}",
+  "name": "Random Explosions",
+  "description": "Lit TNT, creepers or charged creepers appear on players, on a timer or at random. Challenges for playing with friends.",
+  "authors": [
+    "Nav"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.randomexplosions.RandomExplosions"
+    ]
+  },
+  "mixins": [
+    "random-explosions.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "fabric-api": "*",
+    "minecraft": ">=26.3"
+  },
+  "breaks": {
+    "surprise-tnt": "*"
+  },
+  "icon": "assets/random-explosions/icon.png"
+}
