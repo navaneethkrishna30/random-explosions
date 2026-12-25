@@ -7,6 +7,11 @@
   "authors": [
     "Nav"
   ],
+  "contact": {
+    "homepage": "https://github.com/navaneethkrishna30/random-explosions",
+    "sources": "https://github.com/navaneethkrishna30/random-explosions",
+    "issues": "https://github.com/navaneethkrishna30/random-explosions/issues"
+  },
   "license": "MIT",
   "environment": "*",
   "entrypoints": {
